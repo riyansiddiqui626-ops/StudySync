@@ -1,6 +1,6 @@
 # StudySync
 
-AI-powered study group finder MVP for hackathon demos.
+AI-powered study group finder MVP for hackathon.
 
 ## What works in this version
 
